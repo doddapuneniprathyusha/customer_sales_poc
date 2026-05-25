@@ -1,0 +1,5 @@
+INSERT INTO Product VALUES (1001, 'Laptop', 'Electronics', 50000);
+INSERT INTO Product VALUES (1002, 'Mobile', 'Electronics', 20000);
+INSERT INTO Product VALUES (1003, 'Table', 'Furniture', 15000);
+INSERT INTO Product VALUES (1004, 'Chair', 'Furniture', 5000);
+INSERT INTO Product VALUES (1005, 'TV', 'Electronics', 40000);

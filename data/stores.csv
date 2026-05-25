@@ -1,0 +1,5 @@
+INSERT INTO Stores VALUES (1, 'Store_A', 'Gurgaon');
+INSERT INTO Stores VALUES (2, 'Store_B', 'Delhi');
+INSERT INTO Stores VALUES (3, 'Store_C', 'Mumbai');
+INSERT INTO Stores VALUES (4, 'Store_D', 'Bangalore');
+INSERT INTO Stores VALUES (5, 'Store_E', 'Hyderabad');

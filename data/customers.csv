@@ -1,0 +1,5 @@
+INSERT INTO Customer VALUES (101, 'Alice', 'Gurgaon');
+INSERT INTO Customer VALUES (102, 'Bob', 'Delhi');
+INSERT INTO Customer VALUES (103, 'Chris', 'Mumbai');
+INSERT INTO Customer VALUES (104, 'David', 'Bangalore');
+INSERT INTO Customer VALUES (105, 'Emma', 'Hyderabad');
